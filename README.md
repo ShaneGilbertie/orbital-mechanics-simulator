@@ -1,6 +1,6 @@
 # Orbital Mechanics Simulator
 
-I started this project with a question I could picture but didn't yet know how to code. How do I take Newton's laws, put two objects on a screen, and make them fall toward or orbit each other? Once I could do that, I wanted to see what happened with three bodies or a whole system, and how I could tell whether the motion I was seeing was physically plausible.
+I started this project with the hope of being able to simulate any number of bodies and their interactions for approximate orbital dynamics. Once I could do that, I wanted to run tests on the whole system and how I could tell whether the motion I was seeing was physically plausible.
 
 This is where I keep the simulator and the experiments I use to answer those questions. I worked through the physics and numerical methods step by step, and used ChatGPT to help me work through parts of the Python and Tkinter code I was new to. I keep the equations, implementation, and benchmark results together so I can explain a change and show how I'd test it before building on it.
 
